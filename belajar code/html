@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website Pertamaku</title>
+
+    <style>
+        body {
+            background-color: #f0f8ff;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            color: #2c3e50;
+        }
+
+        p {
+            color: #555;
+            font-size: 18px;
+        }
+
+        .btn-ig {
+            display: inline-block;
+            padding: 12px 26px;
+            background-color: #ce1d58;
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn-ig:hover {
+            background-color: hsl(345, 68%, 48%);
+            transform: scale(1.05);
+        }
+
+        /* CSS untuk gambar Instagram */
+        .foto-profil {
+            width: 100px;         /* bisa ubah 80px / 150px sesuai selera */
+            height: auto;
+            border-radius: 50%;   /* biar bulat */
+            margin: 20px auto;
+            display: block;
+            border: 4px solid #e84393; /* border pink */
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Halo Dunia!</h1>
+    <p>Hai, aku lagi belajar nih</p>
+
+    <h1>Aku Adiva 🚀</h1>
+    <p>Cita-citaku jadi web developer!</p>
+
+    <br>
+
+    <!-- Container tombol + gambar -->
+    <div class="instagram-container">
+        <!-- Tombol Instagram -->
+        <a href="https://instagram.com/etheareal_4a"
+           target="_blank"
+           class="btn-ig">
+           Instagram Adiva 📸
+        </a>
+
+        <!-- Gambar Instagram -->
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1024px-Instagram_logo_2022.svg.png"
+             alt="Instagram Adiva"
+             class="foto-profil">
+    </div>
+
+</body>
